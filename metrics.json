@@ -1,0 +1,7 @@
+{
+    "digit_accuracy": 0.9898999929428101,
+    "digit_loss": 0.026803387328982353,
+    "alphabet_accuracy": 0.9132432341575623,
+    "alphabet_loss": 0.2595685124397278,
+    "epochs": 5
+}
